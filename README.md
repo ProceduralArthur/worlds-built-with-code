@@ -11,15 +11,19 @@ The scripts behind the videos of the [Procedural Arthur](https://www.youtube.com
 | 04 | I gave my AI agent real assets: it planted 124,966 plants in Unreal 5.8, then crashed the editor | <img src="images/04-real-assets.gif" width="260" alt="Same cameras before and after the session: slopes, forest floor and reeds"> | https://youtu.be/lZH6nyIS61g | no code folder (the agent wrote it inside the Unreal project) |
 | 05 | AI made my drone in 3D. It couldn't fly: propellers that spin true, and a swept-volume collision check | <img src="05-seed-propellers/images/seed_rig.gif" width="260" alt="Seed's rig: propellers spinning on their own axes"> | https://youtu.be/WJsC8znyZXU | [05-seed-propellers](05-seed-propellers/) |
 | 06 | My ground script broke. My AI agent fixed it 23 times: a ground kit applied to the island in Unreal 5.8 | <img src="images/06-clay-to-rock.gif" width="260" alt="Before and after: the island slopes go from clay to scanned rock"> | https://youtu.be/4oOlxy6dPa4 | no code folder (the kit script lives inside the Unreal project) |
+| 07 | How Mara was made: pencil pages, traced backwards from her 3D model, to a running game character in Unreal 5.8 | <img src="images/07-mara-pencil-to-colour.gif" width="260" alt="A model-sheet page: Mara drawn in blue pencil, then filled with her colours"> | https://youtu.be/_4AN7tzXIGQ | no code folder (the blue-pencil script only runs on Mara's own model) |
+| 08 | From the drone, my island looked fake. Claude found out why: the sea that ended in a square and an orange sun, fixed in Unreal 5.8 | <img src="08-island-from-the-drone/images/island_before_after.gif" width="260" alt="Before and after from the same drone camera: the square edge in the sea disappears and the slope turns from orange to grey rock"> | https://youtu.be/guyG8OYk_bk | [08-island-from-the-drone](08-island-from-the-drone/) |
 
 More episodes will be added as they come out.
 
 ## How to use
 
-Every folder has its own README with the steps from the video, the Blender version it was tested on and the exact
-command line. The scripts run headless (`blender -b ... --python ...`) on the CPU, so you do not need a GPU.
+Every folder has its own README with the steps from the video, the version it was tested on (Blender, plain Python or
+Unreal Engine) and the exact command line. The Blender and plain-Python scripts run headless on the CPU
+(`blender -b ... --python ...` or `python ...`), so you do not need a GPU; the Unreal Engine scripts run inside the
+editor (Output Log, `py ...`).
 
 ## License
 
-Code: [MIT](LICENSE). Images, renders and the Ilhinha character are **not** under the MIT license
+Code: [MIT](LICENSE). Images, renders and the channel's characters (Ilhinha, Mara, Seed) are **not** under the MIT license
 (all rights reserved); see [NOTICE.md](NOTICE.md).
