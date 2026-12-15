@@ -121,4 +121,4 @@ names, coordinates measured on Ilhinha). These files are that code split into on
 fixed names and paths turned into options. Our production version also baked a colour-corrected texture and used
 masks drawn by hand around the eyes and the waterfall; those parts only make sense on our model, so they were left out.
 
-The images in this folder and the Ilhinha character are not under the MIT license; see [LICENSE](../LICENSE).
+The images in this folder and the Ilhinha character are not under the MIT license; see [NOTICE.md](../NOTICE.md).
