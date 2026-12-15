@@ -1,6 +1,6 @@
 # 03 · 200 lines of Python made this landscape
 
-Video: coming soon
+Video: https://youtu.be/-TVunsf7klQ
 
 One Blender Python file builds a whole valley: ridged-noise mountains, a lake, slope-aware materials, a physical sky,
 1,500 trees and 250 rocks. No sculpting, no geometry nodes, no downloaded assets. **One number (the seed) = one world.**
@@ -65,4 +65,4 @@ The image is identical, pixel for pixel, to the one rendered for the video (0 of
 - Renders in the video that use a flight camera, a study light or top-down maps were made for the video; they are
   not part of this script. The images in this folder come from the script as it is.
 
-The images in this folder are not under the MIT license; see [LICENSE](../LICENSE).
+The images in this folder are not under the MIT license; see [NOTICE.md](../NOTICE.md).
