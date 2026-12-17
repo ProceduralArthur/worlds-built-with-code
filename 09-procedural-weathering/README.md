@@ -1,6 +1,6 @@
 # 09 · Turning a plastic AI model into a worn machine with Python
 
-Video: coming 16 Dec 2026 (Procedural Arthur, Built With Code)
+Video: https://youtu.be/ZtHqeVkp-Kc
 
 ![Before and after, same close-up camera: the glossy plastic look turns matte, with chipped edges, specks and scratches](images/seed_before_after.gif)
 
